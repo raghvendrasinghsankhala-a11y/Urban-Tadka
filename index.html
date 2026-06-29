@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Tadka Restaurant Ajmer — Authentic flavors, cozy ambiance, and exceptional service on Kaiser Ganj Road. Dine-in, pickup & delivery available.">
+  <title>Urban Tadka Restaurant | Ajmer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🌶</span>
+        <span class="logo-text">
+          <strong>Urban Tadka</strong>
+          <small>अर्बन तड़का</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-sm">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-tag">Ajmer's Finest Dining Experience</p>
+        <h1>Urban Tadka<br><span class="hindi">अर्बन तड़का रेस्टोरेंट</span></h1>
+        <p class="hero-desc">Rich flavors, warm hospitality, and a cozy ambiance on the 4th floor — where every dish tells a story of authentic taste.</p>
+        <div class="hero-meta">
+          <div class="rating-badge">
+            <span class="stars">★★★★★</span>
+            <span><strong>4.8</strong> · 103 reviews</span>
+          </div>
+          <div class="price-badge">₹200–400 per person</div>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Reserve a Table</a>
+          <a href="#menu" class="btn btn-outline">Order Online</a>
+        </div>
+        <div class="hero-services">
+          <span>✓ Dine-in</span>
+          <span>✓ Kerbside Pickup</span>
+          <span>✓ No-contact Delivery</span>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About Us</span>
+          <h2>A Taste of Tradition,<br>Served with Modern Flair</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Urban Tadka restaurant interior">
+            <div class="about-badge">
+              <span class="badge-num">4.8</span>
+              <span class="badge-text">Google Rating</span>
+            </div>
+          </div>
+          <div class="about-text">
+            <p>Welcome to <strong>Urban Tadka Restaurant</strong>, nestled on the 4th floor overlooking Kaiser Ganj Road in the heart of Ajmer. We bring together the best of Indian and Oriental cuisines in a setting that strikes the perfect balance between cozy and sophisticated.</p>
+            <p>From our signature Non Veg Oriental Platter to classic North Indian favorites, every dish is crafted with rich flavors, perfect seasoning, and the freshest ingredients. Our attentive team ensures a smooth and pleasant dining experience every time you visit.</p>
+            <ul class="about-features">
+              <li>
+                <span class="feature-icon">🍽</span>
+                <div>
+                  <strong>Multi-Cuisine Menu</strong>
+                  <p>Indian, Oriental & more</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">✨</span>
+                <div>
+                  <strong>Spotless Ambiance</strong>
+                  <p>Clean, cozy & sophisticated</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">🤝</span>
+                <div>
+                  <strong>Polite Staff</strong>
+                  <p>Attentive & courteous service</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu section section-dark" id="menu">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Our Menu</span>
+          <h2>Flavors That Delight</h2>
+          <p class="section-sub">Brilliant variety — every dish delivers on taste</p>
+        </div>
+
+        <div class="menu-highlight">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Non Veg Oriental Platter">
+          <div class="highlight-content">
+            <span class="highlight-tag">Chef's Special</span>
+            <h3>Non Veg Oriental Platter</h3>
+            <p>A curated selection of our finest Oriental preparations — perfectly grilled, richly seasoned, and served with signature dips. A must-try for every visitor.</p>
+            <span class="highlight-price">₹449</span>
+          </div>
+        </div>
+
+        <div class="menu-tabs">
+          <button class="menu-tab active" data-category="starters">Starters</button>
+          <button class="menu-tab" data-category="main">Main Course</button>
+          <button class="menu-tab" data-category="oriental">Oriental</button>
+          <button class="menu-tab" data-category="beverages">Beverages</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Reviews</span>
+          <h2>What Our Guests Say</h2>
+          <div class="reviews-summary">
+            <span class="big-rating">4.8</span>
+            <div>
+              <span class="stars">★★★★★</span>
+              <p>Based on 103 Google reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-tags">
+          <span>polite staff</span>
+          <span>flavorful dishes</span>
+          <span>smooth dining</span>
+          <span>great ambiance</span>
+          <span>delicious food</span>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"The restaurant is on the 4th floor of the building. The staff was polite and helpful, food was delicious. I strongly recommend a visit. My personal thanks to Nikita."</p>
+            <footer>
+              <strong>Martin Kakas</strong>
+              <span>Local Guide · 5 months ago</span>
+            </footer>
+          </article>
+          <article class="review-card featured">
+            <div class="review-stars">★★★★★</div>
+            <p>"What a fantastic place! The moment I stepped inside, the cleanliness was noticeable. The ambiance strikes a perfect balance between cozy and sophisticated. The menu offers a brilliant variety and the dishes truly deliver on taste."</p>
+            <footer>
+              <strong>Keshav Singaniya</strong>
+              <span>8 months ago</span>
+            </footer>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Urban Tadka in Ajmer is a great choice for anyone craving delicious food with authentic flavors. The dishes stand out for their rich taste and perfect seasoning. The service team was attentive and courteous."</p>
+            <footer>
+              <strong>Durgesh Kumar</strong>
+              <span>6 months ago</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section section-dark" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="section-header">
+              <span class="section-label">Visit Us</span>
+              <h2>Find Your Table</h2>
+            </div>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <p>Kaiser Ganj Rd, Asha Ganj<br>Ajmer, Rajasthan 305001</p>
+                  <a href="https://maps.google.com/?q=Urban+Tadka+Restaurant+Ajmer" target="_blank" rel="noopener">Get Directions →</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+9101454504543">0145 450 4543</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <strong>Hours</strong>
+                  <p>Open daily · Closes 11:30 PM</p>
+                  <span class="status-open">● Open Now</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">💰</span>
+                <div>
+                  <strong>Price Range</strong>
+                  <p>₹200–400 per person</p>
+                </div>
+              </li>
+            </ul>
+            <div class="contact-actions">
+              <a href="tel:+9101454504543" class="btn btn-primary">Call to Reserve</a>
+              <a href="https://maps.google.com/?q=Urban+Tadka+Restaurant+Ajmer" target="_blank" rel="noopener" class="btn btn-outline">View on Maps</a>
+            </div>
+          </div>
+          <div class="contact-form-wrap">
+            <h3>Reserve a Table</h3>
+            <form class="contact-form" id="reserveForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="Your phone number">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Date</label>
+                  <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                  <label for="guests">Guests</label>
+                  <select id="guests" name="guests" required>
+                    <option value="">Select</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6+">6+ Guests</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Special Requests</label>
+                <textarea id="message" name="message" rows="3" placeholder="Any dietary preferences or special occasions?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Request Reservation</button>
+              <p class="form-note">We'll confirm your booking via phone call.</p>
+            </form>
+          </div>
+        </div>
+        <div class="map-embed">
+          <iframe
+            title="Urban Tadka Restaurant location"
+            src="https://maps.google.com/maps?q=Urban+Tadka+Restaurant+Kaiser+Ganj+Rd+Ajmer&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🌶</span>
+        <div>
+          <strong>Urban Tadka Restaurant</strong>
+          <p>अर्बन तड़का रेस्टोरेंट अजमेर</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Urban Tadka Restaurant, Ajmer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
